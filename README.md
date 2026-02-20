@@ -178,3 +178,4 @@ This project is open source and available for educational purposes.
 - Groq for providing fast AI inference
 - FastAPI and React communities
 - Tailwind CSS for beautiful styling
+# Construction-Planning-System-CPS-
